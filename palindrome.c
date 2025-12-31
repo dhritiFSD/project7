@@ -5,10 +5,12 @@ int main()
 	int i,lenght=0,flag=1;
 	printf("Enter the word:");
 	gets(str);
+	//find the lenght without using strlen
 	while(str[lenght]!='\0')
 	{
 		lenght++;
 	}
+	//check plaindrome
 	for(i=0;i<lenght/2;i++)
 	{
 		if(str[i]!=str[lenght-i-1])
@@ -26,3 +28,4 @@ int main()
 		printf("word is not palindrom!\n");
 	}
 }
+
